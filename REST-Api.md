@@ -55,7 +55,7 @@ Authorization: Bearer &lt;token&gt;
   "name": "Ana",
   "email": "ana@example.com"
 }
-
+```
 ---
 
 ## 📦 5. Response Format
