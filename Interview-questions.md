@@ -59,4 +59,28 @@
 > The pipeline runs **unit tests, linting, UI tests (e.g., Selenium)**, and API tests automatically.  
 > This helps catch bugs earlier and ensures the application is stable before release.  
 
+---
 
+## What is the DOM?
+Answer:
+
+> The DOM stands for Document Object Model.
+> It’s a programming interface for web documents — basically, it represents the structure of a web page as a tree of elements (like \<div>\, \<button>\, \<input>\, etc.).  
+>
+> It allows scripts like JavaScript or Selenium to access and manipulate the content, structure, and styling of the web page dynamically.
+>
+> Why is the DOM important for QA / Test Automation?  
+> A QA engineer interacts with the DOM to:
+>
+> * Locate elements using locators like id, class, xpath, css selectors, etc.
+> * Check visibility, state, or content of elements (is_displayed(), get_attribute())
+> * Simulate user actions like clicking buttons, entering text, or submitting forms
+>
+> For example, in Selenium or Playwright, I use selectors to interact with elements on the DOM:
+> ```
+> driver.find_element(By.ID, "submit-button").click()
+> ```
+> Extra:
+> _The DOM updates dynamically when JavaScript modifies the page, so understanding how the DOM changes is important when handling AJAX elements, waits, or dynamic content._
+
+---
