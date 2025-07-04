@@ -1,4 +1,4 @@
-# 🌐 REST API – Interview Review Guide (QA/SDET Focus)
+# 🌐 REST API – Interview Review Guide
 
 ---
 
@@ -113,3 +113,36 @@ Lightweight, simple | Heavy, XML-based
 Uses JSON or XML | Only XML
 Stateless | Can be stateful
 Fast and widely used | Used in enterprise systems
+
+---
+
+## 📘 10: Best Practices for REST APIs
+
+* Use nouns in URLs (/users, not /getUsers)
+* Use proper HTTP methods
+* Return meaningful status codes
+* Validate inputs and return error messages
+* Secure endpoints with auth
+* Use pagination for large lists (?page=2&limit=10)
+
+---
+
+# Common REST API Interview Questions
+
+---
+
+## ✅ 1. What’s the difference between PUT and PATCH?
+Answer:
+
+> **PUT** is used to completely replace a resource. It requires the full payload.
+> **PATCH** is used to partially update a resource — only the fields you want to change.
+
+> Example:
+> * PUT /users/1 with full user data
+
+> * PATCH /users/1 with only {"email": "new@example.com"}
+
+---
+
+
+
