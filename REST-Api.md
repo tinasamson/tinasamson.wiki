@@ -127,7 +127,7 @@ Fast and widely used | Used in enterprise systems
 
 ---
 
-# Common REST API Interview Questions
+# REST API Interview Questions
 
 ---
 
@@ -136,13 +136,133 @@ Answer:
 
 > **PUT** is used to completely replace a resource. It requires the full payload.
 > **PATCH** is used to partially update a resource — only the fields you want to change.
-
+>
 > Example:
 > * PUT /users/1 with full user data
-
 > * PATCH /users/1 with only {"email": "new@example.com"}
 
 ---
 
+## ✅ 2. What status code do you return for a successful creation?
+Answer:
 
+> The correct status code is 201 Created.
+> It indicates that a new resource was successfully created on the server.
+>
+> Example: POST /users → returns 201 Created and the new resource in the response body.
+
+---
+
+## ✅ 3. How do you test a REST API manually? And automatically?
+Answer:
+
+> **Manually:**
+> I use tools like Postman or curl to send requests, inspect responses, and verify status codes, headers, and body data.
+>
+> **Automatically:**
+> I use frameworks like pytest with the requests library to write automated test cases that check API behavior, including assertions for response codes, structure, and data values.
+
+---
+
+## ✅ 4. What is idempotency in HTTP methods?
+Answer:
+
+> An HTTP method is idempotent if making the same request multiple times has the same effect as making it once.
+>
+> For example:
+> * GET, DELETE, and PUT are idempotent
+> * POST is not idempotent, because it creates a new resource each time
+
+---
+
+## ✅ 5. How do you handle authentication in a REST API?
+Answer:
+
+> There are several ways, but the most common are:
+>
+> * API Keys (simple, but less secure)
+> * Basic Auth (username/password encoded in header)
+> * Bearer Tokens (usually with OAuth 2.0 or JWT)
+>
+> _In headers:_
+>
+> Authorization: Bearer <token>
+
+---
+
+## ✅ 6. What’s the structure of a typical API request/response?
+Answer:
+
+> A typical API request includes:
+>
+> * HTTP Method (GET, POST, etc.)
+> * Endpoint (URL)
+> * Headers (e.g. Content-Type, Authorization)
+> * Body (for POST, PUT, PATCH – usually JSON)
+>
+> The response usually includes:
+>
+> * HTTP Status Code
+> * Headers
+> * JSON body with data or error message
+
+---
+
+## ✅ 7. How do you handle pagination or filtering in APIs?
+Answer:
+
+> Most REST APIs use query parameters to paginate or filter results.
+>
+> Pagination example:
+> ```
+> GET /users?page=2&limit=10
+> ```
+>
+> Filtering example:
+> ```
+> GET /orders?status=completed&date=2024-01-01
+> ```
+
+---
+
+## ✅ 8. What’s the difference between REST and SOAP?
+Answer:
+
+> * **REST** is lightweight, uses JSON or XML, and is stateless. It works over HTTP and is easier to use.
+>
+> * **SOAP** is a protocol that uses only XML, and is more strict and verbose. It often works over HTTP but also supports other protocols.
+>
+> REST is more common in modern web/mobile APIs.
+
+---
+
+## ✅ 9. How do you test for negative cases in API testing?
+Answer:
+
+> I test how the API behaves with invalid input, missing parameters, wrong auth, or non-existent resources.
+>
+> Example tests:
+>
+> * Send POST /users with missing email
+> * Try to GET /orders/9999 (non-existing ID)
+> * Use expired or missing token
+>
+> I assert that the API returns appropriate error codes like 400, 401, 403, or 404.
+
+---
+
+## ✅ 10. What are some common response codes and what do they mean?
+Answer:
+Code | Meaning
+-- | --
+200 | OK – successful request
+201 | Created – new resource created
+204 | No Content – successful, but no body
+400 | Bad Request – invalid input
+401 | Unauthorized – no/invalid auth
+403 | Forbidden – access denied
+404 | Not Found – resource doesn't exist
+500 | Internal Server Error – server crash or bug
+
+---
 
