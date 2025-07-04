@@ -55,63 +55,57 @@ Authorization: Bearer &lt;token&gt;
   "name": "Ana",
   "email": "ana@example.com"
 }
-</code></pre>
-<hr>
-<h2>📦 5. Response Format</h2>
-<p>Most REST APIs return <strong>JSON</strong>:</p>
-<pre><code class="language-json">{
+
+---
+
+## 📦 5. Response Format
+Most REST APIs return JSON:
+```
+{
   "id": 123,
   "name": "Ana",
   "email": "ana@example.com"
 }
-</code></pre>
-<hr>
-<h2>🔐 6. Authentication Methods</h2>
-<ul>
-<li>
-<p><strong>No Auth</strong> (public endpoints)</p>
-</li>
-<li>
-<p><strong>API Key</strong></p>
-</li>
-<li>
-<p><strong>Basic Auth</strong></p>
-</li>
-<li>
-<p><strong>OAuth 2.0 / Bearer Tokens</strong> (most common for secure APIs)</p>
-</li>
-</ul>
-<p>Example header:</p>
-<pre><code class="language-http">Authorization: Bearer eyJhbGciOiJIUzI1...
-</code></pre>
-<hr>
-<h2>⚙️ 7. Tools to Test REST APIs</h2>
-<ul>
-<li>
-<p><strong>Postman</strong> 🧪 (manual testing, assertions, environments)</p>
-</li>
-<li>
-<p><strong>curl</strong> (CLI testing)</p>
-</li>
-<li>
-<p><strong>pytest + requests</strong> (automated API testing in Python)</p>
-</li>
-<li>
-<p><strong>Newman</strong> (Postman test runner for CI)</p>
-</li>
-</ul>
-<hr>
-<h2>🧰 8. REST in Automated Tests (Python Example)</h2>
-<pre><code class="language-python">import requests
+```
+
+---
+
+## 🔐 6. Authentication Methods
+* No Auth (public endpoints)
+* API Key
+* Basic Auth
+* OAuth 2.0 / Bearer Tokens (most common for secure APIs)
+
+Example header:
+```
+Authorization: Bearer eyJhbGciOiJIUzI1...
+```
+
+---
+
+## ⚙️ 7. Tools to Test REST APIs
+
+* Postman 🧪 (manual testing, assertions, environments)
+* curl (CLI testing)
+* pytest + requests (automated API testing in Python)
+* Newman (Postman test runner for CI)
+
+---
+
+## 🧰 8. REST in Automated Tests (Python Example)
+```
+import requests
 
 def test_get_user():
     response = requests.get("https://api.example.com/users/1")
     assert response.status_code == 200
     data = response.json()
     assert data["name"] == "Ana"
-</code></pre>
-<hr>
-<h2>🔄 9. REST vs SOAP (Quick Comparison)</h2>
+```
+
+---
+
+## 🔄 9. REST vs SOAP (Quick Comparison)
 
 REST | SOAP
 -- | --
@@ -119,54 +113,3 @@ Lightweight, simple | Heavy, XML-based
 Uses JSON or XML | Only XML
 Stateless | Can be stateful
 Fast and widely used | Used in enterprise systems
-
-
-<hr>
-<h2>❓ 10. Common REST API Interview Questions</h2>
-<ul>
-<li>
-<p>What’s the difference between PUT and PATCH?</p>
-</li>
-<li>
-<p>What status code do you return for a successful creation?</p>
-</li>
-<li>
-<p>How do you test a REST API manually? And automatically?</p>
-</li>
-<li>
-<p>What is idempotency in HTTP methods?</p>
-</li>
-<li>
-<p>How do you handle authentication?</p>
-</li>
-<li>
-<p>What’s the structure of a typical API request/response?</p>
-</li>
-<li>
-<p>How do you handle pagination or filtering in APIs?</p>
-</li>
-</ul>
-<hr>
-<h2>📘 Bonus: Best Practices for REST APIs</h2>
-<ul>
-<li>
-<p>Use nouns in URLs (<code inline="">/users</code>, not <code inline="">/getUsers</code>)</p>
-</li>
-<li>
-<p>Use proper HTTP methods</p>
-</li>
-<li>
-<p>Return meaningful status codes</p>
-</li>
-<li>
-<p>Validate inputs and return error messages</p>
-</li>
-<li>
-<p>Secure endpoints with auth</p>
-</li>
-<li>
-<p>Use pagination for large lists (<code inline="">?page=2&amp;limit=10</code>)</p>
-</li>
-</ul>
-<pre><code>
----
