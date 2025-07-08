@@ -1,15 +1,15 @@
-# 🧪 pytest – Backend Testing Cheat Sheet
+# pytest – Backend Testing Cheat Sheet
 
 ---
 
-## 📌 1. What is pytest?
+## 1. What is pytest?
 
 **pytest** is a popular Python testing framework used for:
 - Unit testing
 - Integration testing
 - API/backend testing
 
-✅ Key benefits:
+**Key benefits**:
 - Simple syntax
 - Rich plugin support
 - Powerful fixtures system
@@ -17,7 +17,7 @@
 
 ---
 
-## 🧱 2. Basic Test Structure
+## 2. Basic Test Structure
 
 ```python
 # test_example.py
