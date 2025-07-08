@@ -124,3 +124,51 @@ markers =
 
 ---
 
+## 8. pytest.ini Configuration
+Common config file:
+```
+[pytest]
+addopts = -v --tb=short
+testpaths = tests
+python_files = test_*.py
+```
+
+---
+
+## 9. Setup and Teardown (Alternative to Fixtures)
+Although fixtures are preferred, you can also use:
+```
+def setup_function():
+    print("setup")
+
+def teardown_function():
+    print("teardown")
+```
+
+---
+
+## 10. Plugins and Extensions
+Useful plugins:
+
+* pytest-cov → code coverage
+* pytest-xdist → parallel test execution
+* pytest-html → generate HTML reports
+* pytest-mock → mocking made easy
+
+Install with:
+```
+pip install pytest-cov pytest-html
+```
+
+---
+
+## 11. Best Practices
+* Use clear test names (test_user_login_success)
+* Separate test data with parametrize
+* Keep tests small and focused
+* Use fixtures for DB, auth, setup logic
+* Integrate with CI (GitHub Actions, Jenkins, etc.)
+
+---
+
+
