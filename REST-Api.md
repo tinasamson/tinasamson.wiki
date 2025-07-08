@@ -1,8 +1,8 @@
-# 🌐 REST API – Interview Review Guide
+# REST API – Interview Review Guide
 
 ---
 
-## 📌 1. What is a REST API?
+## 1. What is a REST API?
 
 **REST** (Representational State Transfer) is an architectural style for designing networked applications.  
 A **REST API** allows systems to communicate over **HTTP** using standard methods (GET, POST, etc.).
@@ -14,7 +14,7 @@ RESTful APIs are:
 
 ---
 
-## 🔗 2. HTTP Methods (Verbs)
+## 2. HTTP Methods (Verbs)
 
 | Method | Purpose                  | Example                            |
 |--------|--------------------------|-------------------------------------|
@@ -26,7 +26,7 @@ RESTful APIs are:
 
 ---
 
-## 🧱 3. Common HTTP Status Codes
+## 3. Common HTTP Status Codes
 
 | Code | Meaning                     | Use Case                        |
 |------|-----------------------------|----------------------------------|
@@ -41,7 +41,7 @@ RESTful APIs are:
 
 ---
 
-## 🧪 4. Request Structure
+## 4. Request Structure
 
 **Typical HTTP request to a REST API:**
 
@@ -58,7 +58,7 @@ Authorization: Bearer &lt;token&gt;
 ```
 ---
 
-## 📦 5. Response Format
+## 5. Response Format
 Most REST APIs return JSON:
 ```
 {
@@ -70,7 +70,7 @@ Most REST APIs return JSON:
 
 ---
 
-## 🔐 6. Authentication Methods
+## 6. Authentication Methods
 * No Auth (public endpoints)
 * API Key
 * Basic Auth
@@ -83,7 +83,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1...
 
 ---
 
-## ⚙️ 7. Tools to Test REST APIs
+## 7. Tools to Test REST APIs
 
 * Postman 🧪 (manual testing, assertions, environments)
 * curl (CLI testing)
@@ -92,7 +92,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1...
 
 ---
 
-## 🧰 8. REST in Automated Tests (Python Example)
+## 8. REST in Automated Tests (Python Example)
 ```
 import requests
 
@@ -105,7 +105,7 @@ def test_get_user():
 
 ---
 
-## 🔄 9. REST vs SOAP (Quick Comparison)
+## 9. REST vs SOAP (Quick Comparison)
 
 REST | SOAP
 -- | --
@@ -116,7 +116,7 @@ Fast and widely used | Used in enterprise systems
 
 ---
 
-## 📘 10: Best Practices for REST APIs
+## 10: Best Practices for REST APIs
 
 * Use nouns in URLs (/users, not /getUsers)
 * Use proper HTTP methods
@@ -131,7 +131,7 @@ Fast and widely used | Used in enterprise systems
 
 ---
 
-## ✅ 1. What’s the difference between PUT and PATCH?
+## 1. What’s the difference between PUT and PATCH?
 Answer:
 
 > **PUT** is used to completely replace a resource. It requires the full payload.
@@ -143,7 +143,7 @@ Answer:
 
 ---
 
-## ✅ 2. What status code do you return for a successful creation?
+## 2. What status code do you return for a successful creation?
 Answer:
 
 > The correct status code is 201 Created.
@@ -153,7 +153,7 @@ Answer:
 
 ---
 
-## ✅ 3. How do you test a REST API manually? And automatically?
+## 3. How do you test a REST API manually? And automatically?
 Answer:
 
 > **Manually:**
@@ -164,7 +164,7 @@ Answer:
 
 ---
 
-## ✅ 4. What is idempotency in HTTP methods?
+## 4. What is idempotency in HTTP methods?
 Answer:
 
 > An HTTP method is idempotent if making the same request multiple times has the same effect as making it once.
@@ -175,7 +175,7 @@ Answer:
 
 ---
 
-## ✅ 5. How do you handle authentication in a REST API?
+## 5. How do you handle authentication in a REST API?
 Answer:
 
 > There are several ways, but the most common are:
@@ -190,7 +190,7 @@ Answer:
 
 ---
 
-## ✅ 6. What’s the structure of a typical API request/response?
+## 6. What’s the structure of a typical API request/response?
 Answer:
 
 > A typical API request includes:
@@ -208,7 +208,7 @@ Answer:
 
 ---
 
-## ✅ 7. How do you handle pagination or filtering in APIs?
+## 7. How do you handle pagination or filtering in APIs?
 Answer:
 
 > Most REST APIs use query parameters to paginate or filter results.
@@ -225,7 +225,7 @@ Answer:
 
 ---
 
-## ✅ 8. What’s the difference between REST and SOAP?
+## 8. What’s the difference between REST and SOAP?
 Answer:
 
 > * **REST** is lightweight, uses JSON or XML, and is stateless. It works over HTTP and is easier to use.
@@ -236,7 +236,7 @@ Answer:
 
 ---
 
-## ✅ 9. How do you test for negative cases in API testing?
+## 9. How do you test for negative cases in API testing?
 Answer:
 
 > I test how the API behaves with invalid input, missing parameters, wrong auth, or non-existent resources.
@@ -251,7 +251,7 @@ Answer:
 
 ---
 
-## ✅ 10. What are some common response codes and what do they mean?
+## 10. What are some common response codes and what do they mean?
 Answer:
 Code | Meaning
 -- | --
