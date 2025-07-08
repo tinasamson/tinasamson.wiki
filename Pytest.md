@@ -171,4 +171,87 @@ pip install pytest-cov pytest-html
 
 ---
 
+# 🧪 pytest – Common Interview Questions and Answers
+
+---
+
+## ❓ 1. How do you write reusable setup code in pytest?
+
+**Answer:**
+
+> You use **fixtures** with the `@pytest.fixture` decorator. Fixtures allow you to define setup (and optional teardown) logic that can be reused across multiple test functions.
+>
+> ```python
+> import pytest
+>
+> @pytest.fixture
+> def db_connection():
+>     conn = connect_to_test_db()
+>     yield conn
+>     conn.close()
+> ```
+> You can then inject the fixture into any test:
+> ```
+> def test_users_query(db_connection):
+>     result = db_connection.query("SELECT * FROM users")
+>     assert result
+> ```
+> Fixtures improve readability, modularity, and test maintainability.
+
+---
+
+## 2. What’s the difference between @pytest.fixture and setup_function()?
+Answer:
+
+> * @pytest.fixture is modern, flexible, and reusable. It allows for:
+>   * Dependency injection
+>   * Different scopes (function, module, session)
+>   * Multiple fixtures in a test
+> * setup_function() is part of the older xUnit-style setup system. It runs before every test function in the module and doesn’t allow dependency injection.
+>
+> **Best practice**: Use fixtures for cleaner, modular test setups.
+
+---
+
+## 3. How do you test APIs with pytest?
+Answer:
+
+> You can test APIs by combining pytest with the requests library:
+> ```
+> import requests
+>
+> def test_get_user():
+>     response = requests.get("https://api.example.com/users/1")
+>     assert response.status_code == 200
+>     assert "username" in response.json()
+> ```
+> You can also use fixtures to reuse common logic like authentication or base URLs:
+> ```
+> @pytest.fixture
+> def api_headers():
+>     return {"Authorization": "Bearer token123"}
+> ```
+> This improves test reusability and reduces duplication.
+
+---
+
+## 4. How do you parametrize tests?
+Answer:
+
+> You use the @pytest.mark.parametrize decorator to run the same test with different sets of inputs:
+> ```
+> import pytest
+>
+> @pytest.mark.parametrize("a, b, expected", [
+>     (1, 2, 3),
+>     (2, 2, 4),
+>     (5, 0, 5),
+> ])
+> def test_add(a, b, expected):
+>     assert a + b == expected
+> ```
+> Parametrization is useful for data-driven testing and improves coverage without writing duplicate test cases.
+
+---
+
 
