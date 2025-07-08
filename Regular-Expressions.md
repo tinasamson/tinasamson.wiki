@@ -67,3 +67,38 @@ text = "123-45-6789"
 
 if re.match(pattern, text):
     print("Valid format")
+```
+
+---
+
+🌐 JavaScript Regex Example
+```
+const pattern = /^\d{3}-\d{2}-\d{4}$/;
+const text = "123-45-6789";
+
+if (pattern.test(text)) {
+  console.log("Valid format");
+}
+```
+
+---
+
+## 6. Regex Flags
+
+Flag | Python | JavaScript | Meaning
+-- | -- | -- | --
+i | re.IGNORECASE | /pattern/i | Case-insensitive
+g | N/A | /pattern/g | Global search (all matches)
+m | re.MULTILINE | /pattern/m | ^ and $ match line start/end
+s | re.DOTALL | /pattern/s | . matches newline too
+
+---
+
+## 7. Best Practices
+
+* Use raw strings in Python: r"^\d{3}$"
+* Always test your regex with tools like [regex101.com](https://regex101.com/)
+* Prefer clarity over complexity
+* Use named groups or comments in complex regex (Python: (?P<name>...))
+
+
