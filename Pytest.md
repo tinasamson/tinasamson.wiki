@@ -254,4 +254,55 @@ Answer:
 
 ---
 
+## 5. How can you organize tests into logical groups?
+Answer:
 
+> You can group tests using custom markers (tags):
+> ```
+> import pytest
+>
+> @pytest.mark.api
+> def test_login_api():
+>     ...
+> ```
+> And run specific groups like:
+> ```
+> pytest -m "api"
+> ```
+> Declare them in pytest.ini:
+> ```
+> [pytest]
+> markers =
+>     api: mark API-related tests
+>     db: mark database tests
+> ```
+> Other ways to organize:
+>
+> * Group by folders and modules
+> * Use test classes for shared fixtures or context
+
+---
+
+## 6. How do you run only a subset of tests?
+Answer:
+
+> Several ways to run specific tests:
+> * By file:
+> ```
+> pytest tests/test_login.py
+> ```
+> * By test name or keyword:
+> ```
+> pytest -k "login"
+> ```
+> * By marker:
+> ```
+> pytest -m "api"
+> ```
+> * By folder:
+> ```
+> pytest tests/api/
+> ```
+> This is useful for running focused test subsets during development or CI/CD pipelines.
+
+---
