@@ -171,11 +171,11 @@ pip install pytest-cov pytest-html
 
 ---
 
-# 🧪 pytest – Common Interview Questions and Answers
+# pytest – Common Interview Questions and Answers
 
 ---
 
-## ❓ 1. How do you write reusable setup code in pytest?
+## 1. How do you write reusable setup code in pytest?
 
 **Answer:**
 
