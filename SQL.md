@@ -1,9 +1,9 @@
 
-# 🧠 SQL – Interview Review Guide (QA/SDET Focus)
+# SQL – Interview Review Guide (QA/SDET Focus)
 
 ---
 
-## 📌 1. SQL Command Types
+## 1. SQL Command Types
 
 - **DQL**: `SELECT`
 - **DML**: `INSERT`, `UPDATE`, `DELETE`
@@ -12,7 +12,7 @@
 
 ---
 
-## 🔍 2. SELECT – Basic Queries
+## 2. SELECT – Basic Queries
 
 ```sql
 SELECT column1, column2 FROM table;
@@ -38,7 +38,7 @@ WHERE name LIKE '%test%';
 
 ---
 
-## 📊 3. Aggregation Functions
+## 3. Aggregation Functions
 
 * `COUNT()` → total rows
 * `SUM()` → total value
@@ -52,7 +52,7 @@ SELECT AVG(price) FROM products;
 
 ---
 
-## 📚 4. GROUP BY and HAVING
+## 4. GROUP BY and HAVING
 
 * `GROUP BY` → groups rows with the same value
 * `HAVING` → filters groups (used after aggregation)
@@ -70,7 +70,7 @@ HAVING SUM(total) > 1000;
 
 ---
 
-## 🔄 5. ORDER BY – Sorting Results
+## 5. ORDER BY – Sorting Results
 
 ```sql
 SELECT * FROM employees ORDER BY last_name ASC;
@@ -79,7 +79,7 @@ SELECT * FROM products ORDER BY price DESC;
 
 ---
 
-## 🔗 6. JOINS – Combining Tables
+## 6. JOINS – Combining Tables
 
 ### ▸ INNER JOIN (only matching rows)
 
@@ -105,7 +105,7 @@ LEFT JOIN orders o ON c.id = o.customer_id;
 
 ---
 
-## 🧪 7. Subqueries (Nested SELECTs)
+## 7. Subqueries (Nested SELECTs)
 
 ```sql
 SELECT name FROM employees 
@@ -116,7 +116,7 @@ WHERE salary > (
 
 ---
 
-## ✍️ 8. INSERT / UPDATE / DELETE
+## 8. INSERT / UPDATE / DELETE
 
 ```sql
 INSERT INTO employees (name, age) 
@@ -134,7 +134,7 @@ WHERE id = 10;
 
 ---
 
-## 🔐 9. Keys and Constraints
+## 9. Keys and Constraints
 
 * `PRIMARY KEY`: unique identifier
 * `FOREIGN KEY`: references another table
@@ -142,7 +142,7 @@ WHERE id = 10;
 
 ---
 
-## 🧠 10. Common Interview Questions (QA Focus)
+## 10. Common Interview Questions (QA Focus)
 
 * How do you count distinct values?
 
@@ -176,7 +176,7 @@ WHERE role IN ('QA', 'DevOps')
 
 ---
 
-## 🛠️ QA-Specific Use Cases
+## QA-Specific Use Cases
 
 * Data validation between environments
 * Generate test data for automation
@@ -213,7 +213,7 @@ When the data is unstructured, changes frequently, or when fast development and 
 <blockquote>
 Use validation rules, test data formats, required fields, and test how the app handles missing or extra fields.
 </blockquote>
-3. Can you write or understand basic queries in both?
+3. Can you write or understand basic queries in both? 
 **MySQL:** 
 
 ``` SELECT * FROM users WHERE age &gt; 30;```
