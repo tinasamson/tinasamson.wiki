@@ -213,7 +213,8 @@ When the data is unstructured, changes frequently, or when fast development and 
 <blockquote>
 Use validation rules, test data formats, required fields, and test how the app handles missing or extra fields.
 </blockquote>
-3. Can you write or understand basic queries in both? 
+3. Can you write or understand basic queries in both?  
+
 **MySQL:** 
 
 ``` SELECT * FROM users WHERE age &gt; 30;```
