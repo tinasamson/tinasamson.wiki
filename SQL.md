@@ -214,8 +214,10 @@ When the data is unstructured, changes frequently, or when fast development and 
 Use validation rules, test data formats, required fields, and test how the app handles missing or extra fields.
 </blockquote>
 3. Can you write or understand basic queries in both?
-**MySQL:**
+**MySQL:** 
+
 ``` SELECT * FROM users WHERE age &gt; 30;```
 
-**MongoDB:**
+**MongoDB:** 
+
 ```db.users.find({ age: { $gt: 30 } });```
