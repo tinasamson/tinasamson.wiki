@@ -1,4 +1,5 @@
-# ✅ 7 Principles of Software Testing – Bilingual Summary 🇬🇧🇪🇸
+
+# The 7 principles of testing 
 
 | # | English Principle                                             | Spanish Translation & Explanation                                                                 |
 |---|---------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
