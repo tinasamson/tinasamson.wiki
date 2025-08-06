@@ -185,4 +185,37 @@ WHERE role IN ('QA', 'DevOps')
 
 ---
 
+# MySQL vs MongoDB – Key Differences
 
+Feature | MySQL | MongoDB
+-- | -- | --
+Type | Relational Database (SQL) | Non-Relational / Document Database (NoSQL)
+Data Format | Tables with rows and columns | JSON-like documents (BSON)
+Schema | Fixed schema (must define columns) | Flexible schema (fields can vary per document)
+Queries | Uses SQL (Structured Query Language) | Uses MongoDB query language (similar to JSON)
+Data Relationships | Strong support (JOINs, constraints) | Weaker JOIN support (uses embedding instead)
+Scalability | Vertical (scale up) | Horizontal (scale out easily)
+Transactions | Strong ACID support | Limited ACID support (stronger in newer versions)
+Best For | Structured data with complex relationships | Unstructured or rapidly changing data
+
+
+## Quick Summary:
+
+**MySQL** is like a spreadsheet: strict structure, ideal for well-defined data (e.g., banking, inventory systems).
+**MongoDB** is like a folder of JSON files: flexible, great for fast-changing or nested data (e.g., user profiles, IoT data, logs). 
+
+### Interview questions
+1. When would you use MongoDB over MySQL?
+<blockquote>
+When the data is unstructured, changes frequently, or when fast development and scalability are key (e.g., real-time apps, social media feeds).
+</blockquote>
+2. How would you validate data in MongoDB without a fixed schema?
+<blockquote>
+Use validation rules, test data formats, required fields, and test how the app handles missing or extra fields.
+</blockquote>
+3. Can you write or understand basic queries in both?
+**MySQL:**
+``` SELECT * FROM users WHERE age &gt; 30;```
+
+**MongoDB:**
+```db.users.find({ age: { $gt: 30 } });```
